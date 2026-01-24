@@ -1,2 +1,7 @@
-
+# backup and lock files
+*.bak
 lock.mdb
+
+# zed
+.config/zed/conversations/
+.config/zed/settings_backup.json
