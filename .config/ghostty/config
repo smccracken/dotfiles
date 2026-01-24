@@ -1,4 +1,4 @@
-theme = dark:catppuccin-macchiato,light:catppuccin-macchiato
+theme = Catppuccin Macchiato
 font-family = "MonoLisa"
 font-size = 20
 
@@ -8,3 +8,4 @@ window-padding-balance = true
 window-save-state = always
 
 keybind = cmd+shift+space=toggle_quick_terminal
+keybind = shift+enter=text:\n
