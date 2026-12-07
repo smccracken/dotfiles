@@ -7,6 +7,24 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "cli_default_open_behavior": "existing_window",
+  "project_panel": {
+    "dock": "left"
+  },
+  "outline_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "dock": "left"
+  },
+  "git_panel": {
+    "dock": "left"
+  },
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry"
+    }
+  },
   "context_servers": {
     "mcp-server-context7": {
       "settings": {
@@ -22,17 +40,21 @@
     },
     "enabled_in_text_threads": false,
   },
-  "features": {
-    "edit_prediction_provider": "zed",
-  },
   "agent": {
-    "always_allow_tool_actions": true,
+    "dock": "right",
+    "inline_assistant_model": {
+      "provider": "ollama",
+      "model": "llama3.2:latest",
+      "enable_thinking": false
+    },
     "default_profile": "write",
     "default_model": {
-      "provider": "zed.dev",
-      "model": "claude-sonnet-4",
+      "provider": "ollama",
+      "model": "llama3.2:latest",
     },
   },
+  "hard_tabs": false,
+  "tab_size": 2,
   "base_keymap": "VSCode",
   "vim_mode": false,
   "ui_font_size": 16,
@@ -44,10 +66,9 @@
   },
   "languages": {
     "Astro": {
-      "prettier": {
-        "allowed": true,
-        "plugins": ["prettier-plugin-astro"],
-      },
+      "tab_size": 2,
+      "format_on_save": "on",
+      "formatter": "language_server",
     },
     "TOML": {
       "format_on_save": "off",
