@@ -1,4 +1,5 @@
 require("core")
+require("config.lazy")
 
 vim.cmd("let g:netrw_liststyle = 3")
 
