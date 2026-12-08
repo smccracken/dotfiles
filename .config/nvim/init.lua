@@ -1,11 +1,11 @@
-require("core.options")
+require("core")
 
 vim.cmd("let g:netrw_liststyle = 3")
 
 local opt = vim.opt
 
 opt.backspace = "indent,eol,start"
-opt.clipboard.append("unnamedplus")
+opt.clipboard:append("unnamedplus")
 opt.expandtab = true
 opt.number = true
 opt.relativenumber = true
