@@ -1,7 +1,7 @@
 return {
   {
     "nvim-treesitter/nvim-treesitter",
-    lazy = false, -- main branch does not support lazy-loading
+    lazy = false,
     build = ":TSUpdate",
     config = function()
       require("nvim-treesitter").install({
